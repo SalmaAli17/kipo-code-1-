@@ -1,0 +1,105 @@
+:root {
+  --color-bg: #f5f6ec;
+  --color-surface: #ffffff;
+  --color-surface-2: #fbfbf5;
+
+  --color-ink: #1c1a23;
+  --color-ink-soft: #4a4852;
+  --color-muted: #8b8a92;
+
+  --color-green: #1c6b4a;
+  --color-green-dark: #14432f;
+  --color-green-bg: #dcefdf;
+  --color-green-bg-soft: #e7f4e9;
+
+  --color-purple-bg: #ece6fa;
+  --color-purple-icon: #7a63c9;
+  --color-purple-card: #ece5fb;
+
+  --color-lime: #cdf24f;
+  --color-lime-dark: #b7de3a;
+
+  --color-track: #e8e7de;
+  --color-track-soft: #ece9f7;
+
+  --color-red: #d1483f;
+  --color-red-bg: #fbe7e5;
+  --color-amber: #e0a53a;
+  --color-amber-bg: #faf0dc;
+  --color-ontrack: #2f9e5b;
+  --color-ontrack-bg: #e0f3e5;
+
+  --radius-xl: 28px;
+  --radius-lg: 22px;
+  --radius-md: 16px;
+  --radius-sm: 12px;
+  --radius-pill: 999px;
+
+  --shadow-card: 0 2px 14px rgba(28, 26, 35, 0.06);
+  --shadow-card-strong: 0 6px 24px rgba(28, 26, 35, 0.1);
+
+  --font-display: 'Fredoka', 'Nunito', sans-serif;
+  --font-body: 'Nunito', system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+}
+
+button {
+  font-family: inherit;
+}
+
+input,
+select {
+  font-family: inherit;
+}
+
+.app-shell {
+  width: 100%;
+  max-width: 480px;
+  min-height: 100vh;
+  background: var(--color-bg);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.screen {
+  flex: 1;
+  padding: 20px 20px 110px;
+  overflow-y: auto;
+}
+
+.screen::-webkit-scrollbar {
+  display: none;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display);
+  color: var(--color-ink);
+  margin: 0;
+}
+
+p {
+  margin: 0;
+}
